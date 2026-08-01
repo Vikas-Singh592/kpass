@@ -1,0 +1,9 @@
+cat > .gitignore << 'EOF'
+*.egg-info/
+__pycache__/
+*.pyc
+build/
+dist/
+.venv/
+venv/
+EOF
