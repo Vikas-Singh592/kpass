@@ -52,6 +52,7 @@ all will also offer to launch it.
 ```bash
 git clone https://github.com/Vikas-Singh592/kpass.git
 cd kpass
+cd kpass-main
 chmod +x install.sh
 ./install.sh
 ```
